@@ -18,3 +18,9 @@ no external assets. All artwork is original and drawn in code (inline SVG).
 Single static `index.html` (HTML + CSS + vanilla JavaScript).
 Deterministic artwork, so the only differences between the two pictures are
 the 7 intended ones per level.
+
+[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/puti12345678/spot-the-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/puti12345678/spot-the-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+
+Entered in the make.fun bounty: https://make.fun/bounty/best-spot-the-difference-game-20261215-0400
